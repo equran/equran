@@ -1,13 +1,13 @@
 {
   "name": "equran",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Reserved npm package for equran",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/equran/equran.git"
   },
-  "homepage": "https://github.com/equran/equran#readme",
+  "homepage": "https://github.com/equran/equran",
   "bugs": {
     "url": "https://github.com/equran/equran/issues"
   }
