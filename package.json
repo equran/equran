@@ -1,7 +1,42 @@
 {
   "name": "equran",
-  "version": "0.0.2",
-  "description": "Reserved npm package for equran",
+  "version": "1.0.0",
+  "description": "Official Node.js SDK for EQuran.id API - Access Quran, Tafsir, and Audio",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "node test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "quran",
+    "alquran",
+    "equran",
+    "islam",
+    "islamic",
+    "tafsir",
+    "arabic",
+    "indonesia",
+    "muslim",
+    "ayat",
+    "surat",
+    "recitation"
+  ],
+  "author": "",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -10,5 +45,12 @@
   "homepage": "https://github.com/equran/equran",
   "bugs": {
     "url": "https://github.com/equran/equran/issues"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }
