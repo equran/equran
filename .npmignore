@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Source (published package only needs dist/)
+src/
+
+# Config files
+tsconfig.json
+tsup.config.ts
+
+# Test files
+test.js
+*.test.js
+*.spec.js
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Git
+.git/
+.gitignore
+
+# Environment
+.env
+.env.*
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# Misc
+.cache/
+tmp/
